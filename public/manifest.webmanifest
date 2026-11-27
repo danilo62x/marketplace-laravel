@@ -1,0 +1,12 @@
+{
+  "name": "Marketplace — Multi-loja",
+  "short_name": "Marketplace",
+  "description": "Multi-vendor marketplace template (Laravel + Blade + Alpine + Tailwind).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#465fff",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
